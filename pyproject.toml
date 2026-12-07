@@ -10,5 +10,11 @@ dependencies = [
     "numpy>=2.4.6",
     "pandas>=3.0.5",
     "scikit-learn>=1.9.0",
-    "matplotlib==3.10.6"
+    "matplotlib==3.10.6",
+    "pytest>=9.2.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
 ]
